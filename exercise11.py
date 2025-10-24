@@ -6,7 +6,7 @@ from datetime import datetime, timedelta
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt  # added for plotting
-
+#test
 
 def generate_sales_df(n=200, seed=42):
     np.random.seed(seed)
